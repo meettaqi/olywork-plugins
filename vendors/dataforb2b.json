@@ -1,0 +1,10 @@
+{
+  "slug": "dataforb2b",
+  "name": "DataForB2B",
+  "homepage": "https://dataforb2b.ai",
+  "docs": "https://docs.dataforb2b.ai",
+  "categories": ["people-data", "company-data", "email"],
+  "integration": {"kind": "http", "oauth": false},
+  "license": "See DataForB2B's terms at https://dataforb2b.ai",
+  "notes": "B2B people and company data API: search, enrichment, work email, personal email and mobile. Self-serve keys in the api_key header. Docs and public pricing at the links above."
+}
